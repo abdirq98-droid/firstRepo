@@ -1,0 +1,21 @@
+WHITE = "\033[1;29m"
+
+RED = "\033[1;31m"
+DARK_RED = "\033[2;31m"
+	
+GREEN = "\033[1;32m"
+DARK_GREEN = "\033[2;32m"
+	
+YELLOW = "\033[1;33m"
+DARK_YELLOW = "\033[2;33m"
+	
+BLUE = "\033[1;34m"
+DARK_BLUE = "\033[2;34m"
+	
+PURPLE = "\033[1;35m"
+DARK_PURPLE = "\033[2;35m"
+	
+SKY_BLUE = "\033[1;36m"
+DARK_SKY_BLUE = "\033[2;36m"
+
+RESET = "\033[0m"
